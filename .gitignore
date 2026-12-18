@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Runtime state (auto-created on first run)
+bots.json
+commands.json
+logs/
+bots/manager_bot/database.json
+bots/manager_bot/terminal_history.json
+temp_*
+
+# Bots you add through the manager are your own private projects
+bots/*
+!bots/manager_bot/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
